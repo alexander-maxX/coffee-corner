@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Кофейня Уголок">
+  <rect width="64" height="64" rx="16" fill="#fff7ed"/>
+  <path d="M18 24h26v12c0 7.7-6.3 14-14 14H28c-5.5 0-10-4.5-10-10V24z" fill="#92400e"/>
+  <path d="M44 26h4c3.3 0 6 2.7 6 6s-2.7 6-6 6h-4" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22 18c0-4 3-6 3-8M30 18c0-4 3-6 3-8M38 18c0-4 3-6 3-8" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 52h32" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+</svg>
